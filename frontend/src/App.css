@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 400;
+}
+body {
+    background-color: #ffffff;
+}
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+button:disabled {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+img{
+    height: 30vh;
+    width: 25vw;
+    border-radius: 10px;
+}
+
+a {
+    color: #0000EE;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+a:hover {
+    color: purple;
+}
+
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    height: 8vh;
+    background-color: #191919;
+    color: white;
+    width: 100%;
+
+}
+
+.menus{
+    flex: 1;
+    display: flex;
+}
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 8vh;
+    background-color: #191919;
+}
+
+.logo {
+    cursor: pointer;
+    margin: 10px;
+    font-weight: bolder;
+}
+
+.menu-links {
+    margin: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+}
+
+.item-menu {
+    cursor: pointer;
+    font-size: 21px;
+    text-decoration: underline;
+}
+.item-menu:hover {
+    background-color: #474747;
+    border-radius: 5px;
+}
+
+.header-menu {
+    padding: 10px;
+    color: white;
+    background-color: #2A2A2A;
+    height: 3vw;
+    width: 49.922vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.corpo-menu {
+    width: 49.922vw;
+    height: 42vh;
+    background-color: #474747;
+}
+
+/*.item-lista{
+    width: 500px;
+    height: 40.5px;
+    display: flex;
+    gap: 10px;
+    justify-content:flex-start;
+    background-color: blueviolet;
+    cursor: pointer;
+    font-size: large;
+}
+.item-lista:hover{
+    background-color: rgb(116, 36, 191);
+}*/
+
+.titulo-menu{
+    display: flex;
+    align-items: center;
+}
+
+/*Switch Editor*/
+.slider-editor {
+    gap: 5px;
+    display: flex;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 28px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background-color: #404040;
+    transition: 0.4s;
+    border-radius: 34px;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #4CAF50;
+}
+
+input:checked + .slider::before {
+    transform: translateX(22px);
+}
+
+/*Lista*/
+#projectList{
+    height: 84vh;
+    background-color: #474747;
+    border-right: 0.1px solid #5B5B5B;
+}
+.header-lista {
+    font-size: 15px;
+    display: flex;
+    justify-content:space-evenly;
+    gap: 50px;
+    align-items: center;
+    color: white;
+    background-color: #202020;
+    width: 50vw;
+    height: 7.5%;
+    padding: 10px;
+}
+.item-lista {
+    font-size: 14px;
+    color: white;
+    width: 50vw;
+    height: 5.55vh;
+    background-color: #363636;
+    display: flex;
+    gap: 50px;
+    justify-content:center;
+    align-items: center;
+    padding-left: 6.5%;
+    cursor: pointer;
+    transition: 0.2s;
+    border-bottom: 0.1px solid #5B5B5B;
+}
+strong{
+    text-align: center;
+    width: 250px;
+}
+
+.selected-project {
+    background-color: #4a4a4a;
+}
+.item-lista:hover {
+    background-color: #4a4a4a;
+}
+
+.bnt-page{
+    cursor: pointer;
+    border-radius: 10px;
+    color: white;
+    height: 35px;
+    width: 35px;
+    border: none;
+    background-color: #363636;
+}
+.bnt-page:disabled{
+    color: white;
+    background-color: #5C5C5C;
+}
+.bnt-page:hover{
+    background-color: #5C5C5C;
+}
+
+.btn-form{
+    position: relative;
+    top: 40px;
+    font-size: large;
+    height: 8vh;
+    width: 15%;
+    border-radius: 10px;
+}
+
+.description {
+    font-size: 14px;
+    text-align: start;
+    height: 20vh;
+    width: 32vw;
+}
+textarea:disabled{
+    color:rgb(28, 28, 28);
+}
+input:disabled{
+    color:rgb(28, 28, 28);
+}
+input{
+    height: 2.5vh;
+    width: 12vw;
+}

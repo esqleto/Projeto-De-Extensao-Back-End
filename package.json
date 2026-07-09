@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@fontsource/inter": "^5.2.8",
+    "axios": "^1.17.0"
+  }
+}
